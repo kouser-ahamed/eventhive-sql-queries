@@ -204,7 +204,7 @@ Result:
 ---
 
 ## Viva Video
-[EventHive Viva Video](https://drive.google.com/your-viva-video-link)
+[EventHive Viva Video](https://drive.google.com/file/d/1XytHOsj-WrHA1Ov_IlMhNw0V4HcgDb9t/view?usp=sharing)
 
 ---
 
