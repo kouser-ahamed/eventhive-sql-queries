@@ -12,7 +12,7 @@ FROM
   INNER JOIN users u ON u.id = b.attendee_id
   INNER JOIN events e ON e.id = b.event_id
 ORDER BY
-  b.id;
+  b.id ASC;
 
 
 -- Query 2
@@ -32,7 +32,7 @@ WHERE
       b.event_id = e.id
   )
 ORDER BY
-  e.id;
+  e.id ASC;
 
 
 -- Query 3
@@ -48,11 +48,11 @@ WHERE
   AND e.available_seats > 0
   AND e.date >= '2027-02-01 09:00:00+06'
 ORDER BY
-  e.date,
-  e.id;
+  e.date ASC,
+  e.id ASC;
 
 
-  -- Query 4
+-- Query 4
 SELECT
   e.id AS event_id,
   e.title AS title,
@@ -71,4 +71,4 @@ HAVING
   COUNT(b.id) > 2
 ORDER BY
   revenue DESC,
-  e.id;
+  e.id ASC;
